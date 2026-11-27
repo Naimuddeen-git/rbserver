@@ -1,0 +1,86 @@
+{
+  "resumes": [
+    {
+      "fullName": "Ananya Nair",
+      "location": "Kochi, Kerala",
+      "job": "React Developer",
+      "email": "ananya.nair@example.com",
+      "phone": "+91 9876501234",
+      "linkedin": "linkedin.com/in/ananyanair",
+      "github": "github.com/ananyanair",
+      "degree": "B.Tech Computer Science",
+      "college": "Cochin University",
+      "year": "2026",
+      "skills": [
+        "React",
+        "JavaScript",
+        "JSX",
+        "React Hooks",
+        "Redux",
+        "Component Lifecycle",
+        "API Integration",
+        "State Management",
+        "HTML",
+        "CSS"
+      ],
+      "summary": "React developer with strong knowledge of component-based architecture, React hooks, and state management. Experienced in building fast, dynamic, and responsive web applications.",
+      "id": 2
+    },
+    {
+      "fullName": "Arjun Kumar",
+      "location": "Chennai, Tamil Nadu",
+      "job": "Data Analyst",
+      "email": "arjun.kumar@example.com",
+      "phone": "+91 9123456780",
+      "linkedin": "linkedin.com/in/arjunkumar",
+      "github": "github.com/arjunkumar",
+      "degree": "B.Sc Computer Science",
+      "college": "University of Madras",
+      "year": "2025",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Python",
+        "Data Visualization",
+        "Power BI",
+        "Tableau",
+        "Data Cleaning",
+        "Statistical Analysis",
+        "Pandas",
+        "NumPy"
+      ],
+      "summary": "Detail-oriented data analyst skilled in collecting, analyzing, and interpreting complex datasets to support business decisions. Experienced in data visualization and reporting tools.",
+      "id": 3
+    }
+  ],
+  "downloads": [
+    {
+      "timeStamp": "25/11/2026,function toLocaleTimeString() { [native code] }",
+      "resumeImg": "https://res.cloudinary.com/o9akgzl7/image/upload/v1795675644/kpwlefsgwknvtsvsosz7.png",
+      "resumeId": 2,
+      "jobRole": "React Developer",
+      "id": 1
+    },
+    {
+      "timeStamp": "25/11/2026,function toLocaleTimeString() { [native code] }",
+      "resumeImg": "https://res.cloudinary.com/o9akgzl7/image/upload/v1795675647/zhszcv5cyxpouxwd1mcr.png",
+      "resumeId": 2,
+      "jobRole": "React Developer",
+      "id": 2
+    },
+    {
+      "timeStamp": "25/11/2026,function toLocaleTimeString() { [native code] }",
+      "resumeImg": "https://res.cloudinary.com/o9akgzl7/image/upload/v1795675648/yfwvusxekhwvvl5lorcy.png",
+      "resumeId": 2,
+      "jobRole": "React Developer",
+      "id": 3
+    },
+    {
+      "timeStamp": "26/11/2026,function toLocaleTimeString() { [native code] }",
+      "resumeImg": "https://res.cloudinary.com/o9akgzl7/image/upload/v1795775587/xywyths1w5jfl49hksim.png",
+      "resumeId": 3,
+      "jobRole": "Data Analyst",
+      "id": 4
+    }
+  ]
+}
